@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "GenTracker",
+    "slug": "GenTracker",
+    "version": "1.6.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/gentracker-icon-black.png",
+    "scheme": "gentracker",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/gentracker-icon-black.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.gen.gentracker",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "googleServicesFile": "./google-services.json",
+      "jsEngine": "hermes"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/gentracker-icon-black.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/gentracker-icon-black.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "@react-native-google-signin/google-signin"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "androidNavigationBar": {
+      "visible": "sticky-immersive"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "fe4ad43a-cc23-4289-9fda-7a1fa38f5e0d"
+      }
+    }
+  }
+}
